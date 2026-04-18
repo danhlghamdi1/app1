@@ -1,0 +1,110 @@
+body{
+margin:0;
+padding:0;
+font-family:Arial;
+direction:rtl;
+text-align:center;
+background:#f5f5f5;
+}
+
+h1{
+margin-top:20px;
+color:#ff6600;
+font-size:40px;
+}
+
+#message{
+height:30px;
+font-size:22px;
+color:#4CAF50;
+}
+
+.container{
+position:relative;
+width:100%;
+height:350px;
+margin-top:20px;
+}
+
+#letter{
+width:90px;
+position:absolute;
+cursor:pointer;
+touch-action:none;
+z-index:10;
+}
+
+#dropZone{
+width:200px;
+height:200px;
+border:3px dashed #999;
+margin:20px auto;
+border-radius:20px;
+position:relative;
+z-index:1;
+}
+
+.buttons{
+margin-top:20px;
+}
+
+button{
+padding:15px 25px;
+font-size:28px;
+margin:10px;
+border:none;
+border-radius:20px;
+background:#4CAF50;
+color:white;
+cursor:pointer;
+}
+
+/* ⭐ النجوم */
+.star{
+position:absolute;
+font-size:24px;
+animation: pop 0.6s ease forwards;
+pointer-events:none;
+}
+
+@keyframes pop{
+0%{transform:scale(0); opacity:1;}
+100%{transform:scale(1.5); opacity:0;}
+}
+
+/* 🐛 فتحة */
+@keyframes wormUp{
+0%{transform:translateY(0);}
+25%{transform:translateY(-5px);}
+50%{transform:translateY(-10px);}
+75%{transform:translateY(-5px);}
+100%{transform:translateY(0);}
+}
+
+/* 🐛 كسرة */
+@keyframes wormDown{
+0%{transform:translateY(0);}
+25%{transform:translateY(5px);}
+50%{transform:translateY(10px);}
+75%{transform:translateY(5px);}
+100%{transform:translateY(0);}
+}
+
+/* 🔄 ضمة */
+@keyframes circleMove{
+0%{transform:rotate(0deg);}
+100%{transform:rotate(360deg);}
+}
+
+/* تطبيق مرة واحدة */
+.animate-up{
+animation: wormUp 0.6s ease;
+}
+
+.animate-down{
+animation: wormDown 0.6s ease;
+}
+
+.animate-spin{
+animation: spin 0.6s ease;
+}
